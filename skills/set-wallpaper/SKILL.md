@@ -10,10 +10,10 @@ description: |-
   "换桌面", "恢复壁纸", "屏幕分辨率".
 Metadata:
   role: "skills 级能力（操作系统侧，与 Minecraft 无关）"
-  script: "D:\\rdd\\harness\\rdd-harness\\bin\\set-wallpaper.ps1"
-  bat_entry: "D:\\rdd\\harness\\rdd-harness\\WALLPAPER.bat"
-  source_dir: "C:\\Users\\admin\\Pictures\\Wallpapers-src"
-  output_dir: "C:\\Users\\admin\\Pictures\\Wallpapers"
+  script: "./bin\\set-wallpaper.ps1"
+  bat_entry: "./WALLPAPER.bat"
+  source_dir: "（内部路径已省略）\\Pictures\\Wallpapers-src"
+  output_dir: "（内部路径已省略）\\Pictures\\Wallpapers"
   scheduled_task: "RddWallpaperRotate（每小时一次，schtasks 创建）"
 ---
 

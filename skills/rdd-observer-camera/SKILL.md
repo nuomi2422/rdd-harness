@@ -19,7 +19,7 @@ user-invocable: true
 这不是独立AutoObserver类或登录restoreCompanions；FollowRefresh是附身刷新判据，不另造第二相机。同进程退主菜单重入/首次目标未就绪失败/换目标/丢失或AllOff后不能保证自动恢复，先据实确认失效。
 
 ## 异常失效才恢复稳定相机
-1. 读当前 `D:/rdd/mc/The Best of Twilight Forest/config/numen_api/cam.json`，确认 `target` 是同伴名（RDD）。
+1. 读当前 `（内部路径已省略）/mc/The Best of Twilight Forest/config/numen_api/cam.json`，确认 `target` 是同伴名（RDD）。
 2. 让 Possession 重新绑定：把 `mode` 设为 `OFF`，`possess` 先置空并等一次配置重载，再设回 `RDD`；或游戏内执行 `/cam possess RDD`。
 3. 绝不在要拍摄时调用 `cam_off`/AllOff：它会 `Possession.release()`，把镜头从同伴身上摘掉，且 cam.json 的 possess 不会自动回绑。
 4. `cam_state` 自检：`possession.active=true`、`cameraMatchesTarget=true`、`positionRefreshRequests` 递增；仅 `inWorld/targetVisible` 不算。
