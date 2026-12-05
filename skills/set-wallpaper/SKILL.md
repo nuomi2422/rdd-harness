@@ -23,15 +23,15 @@ Metadata:
 
 ```powershell
 # 1) 双击（最省事）—— 轮播换下一张
-D:\rdd\harness\rdd-harness\WALLPAPER.bat
+./WALLPAPER.bat
 
 # 2) 命令行走一遍轮播 / 看屏幕
 powershell -NoProfile -ExecutionPolicy Bypass -File `
-  "D:\rdd\harness\rdd-harness\bin\set-wallpaper.ps1" -RotateDir "C:\Users\admin\Pictures\Wallpapers-src"
+  "./bin\set-wallpaper.ps1" -RotateDir "（内部路径已省略）/Pictures\Wallpapers-src"
 
 # 3) 指定单张图
 powershell -NoProfile -ExecutionPolicy Bypass -File `
-  "D:\rdd\harness\rdd-harness\bin\set-wallpaper.ps1" -Image "D:\pic.jpg"
+  "./bin\set-wallpaper.ps1" -Image "D:\pic.jpg"
 ```
 
 ## 参数
@@ -69,9 +69,9 @@ powershell -NoProfile -ExecutionPolicy Bypass -File `
 
 ## 轮播已配好
 
-- 源图 4 张：`C:\Users\admin\Pictures\Wallpapers-src\`
+- 源图 4 张：`（内部路径已省略）/Pictures\Wallpapers-src\`
   `1-moon-night.png` / `2-stars-bubbles.png` / `3-sakura-cat.png` / `4-lake-fishing.png`
-- 处理产物：`C:\Users\admin\Pictures\Wallpapers\rotate-01..04-*.jpg`（各约 500KB，1920x1200）
+- 处理产物：`（内部路径已省略）/Pictures\Wallpapers\rotate-01..04-*.jpg`（各约 500KB，1920x1200）
 - 计划任务 `RddWallpaperRotate`：**每小时**换一次（下次运行时间看
   `schtasks /query /tn RddWallpaperRotate /v /fo LIST`）
 - 产物按**序号+原名**命名，所以第二次起命中缓存，不会每小时重新压一遍 5MB 的 PNG
@@ -81,5 +81,5 @@ powershell -NoProfile -ExecutionPolicy Bypass -File `
 
 ## 相关
 
-- 工具注册表（真源）：`D:\rdd\harness\rdd-harness\registry.json` → `tools[]` 里 `os.wallpaper`
+- 工具注册表（真源）：`./registry.json` → `tools[]` 里 `os.wallpaper`
 - 门禁：`bin\harness-gate.js preflight|postflight`

@@ -1,7 +1,7 @@
 # dsh-bench-bridge
 
 This existing plugin is maintained only in this RDD harness directory. The original
-C:\Users\admin\Documents\deepseek-harness\default-workspace\dsh-bench-bridge
+（内部路径已省略）/Documents\deepseek-harness\default-workspace\dsh-bench-bridge
 0.1.0 package remains unchanged as provenance, not a second maintenance source.
 Original file hashes are in provenance.json.
 

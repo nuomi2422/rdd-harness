@@ -50,7 +50,7 @@
 ## 入口（全部离线，不需要游戏）
 
 ```powershell
-node "D:\rdd\harness\rdd-harness\multimodel\bin\harness-run.js" index          # 就是本文件
+node "./multimodel\bin\harness-run.js" index          # 就是本文件
 node "...\harness-run.js" validate <card.yaml>                                 # 测试卡严格校验 + 冻结哈希
 node "...\harness-run.js" plan <card.yaml> [--runtime mock]                    # 能力对账，逐条列缺口
 node "...\harness-run.js" scenarios                                           # 列出故障注入场景

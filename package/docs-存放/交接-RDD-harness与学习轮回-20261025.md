@@ -5,7 +5,7 @@
 
 ## 1 · RDD harness 是什么（5 分钟版）
 
-它是「模型外面那层脚手架」，不是游戏本体。目录 `D:\rdd\harness\rdd-harness\`，独立 git 仓 `nuomi2422/rdd-harness`。
+它是「模型外面那层脚手架」，不是游戏本体。目录 `./`，独立 git 仓 `nuomi2422/rdd-harness`。
 
 | 部件 | 是什么 | 怎么用 |
 |---|---|---|
@@ -64,11 +64,11 @@
 ## 5 · 命令速查
 
 ```powershell
-node D:\rdd\harness\rdd-harness\bin\harness-gate.js selftest          # 门禁自检（35 项）
-node D:\rdd\harness\rdd-harness\bin\exp-card.js list                    # 实验卡
-node D:\rdd\harness\rdd-harness\bin\exp-runner.js status               # 历史运行
-node D:\rdd\harness\rdd-harness\bin\exp-cycle.js analyze <runId>        # 只分析一轮
-node D:\rdd\harness\rdd-harness\bin\checkpoint.js read                  # 醒来先读这张纸
+node ./bin\harness-gate.js selftest          # 门禁自检（35 项）
+node ./bin\exp-card.js list                    # 实验卡
+node ./bin\exp-runner.js status               # 历史运行
+node ./bin\exp-cycle.js analyze <runId>        # 只分析一轮
+node ./bin\checkpoint.js read                  # 醒来先读这张纸
 ```
 
 ## 6 · 文件坐标与今日提交

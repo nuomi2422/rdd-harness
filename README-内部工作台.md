@@ -15,20 +15,20 @@
 > （历史，已解除）**当时规定：不再作为新工程的默认门禁、改用 Agene harness**——2026-10-25 夜作废。
 >
 > ```powershell
-> node D:\Agene\harness\bin\agene-harness.js doctor      # 先体检
-> node D:\Agene\harness\bin\agene-harness.js --help      # 子命令：begin/preflight/verify/postflight/experiment/record/ruleset
+> node （内部路径已省略）/harness\bin\agene-harness.js doctor      # 先体检
+> node （内部路径已省略）/harness\bin\agene-harness.js --help      # 子命令：begin/preflight/verify/postflight/experiment/record/ruleset
 > ```
 >
 > 本目录保留三种用途：
 > 1. **历史参照** —— 查"当年为什么这样设计"（`registry.json` 的 35 条门禁判据、`standards.md` 的 40 条规范）；
 > 2. **游戏域专用脚本** —— `bin\send-mc-command.ps1`、`bin\snapshot-world.js`、`bin\weekly-metrics.js`、`stager*`、`skills\`；
 > 3. **迁移对照** —— 哪些能力还没搬去 Agene，见
->    `D:\rdd\docs\rdd-docs\rdd架构\harness对照-rdd-vs-agene-20261025.md`。
+>    `（内部路径已省略）/docs\rdd-docs\rdd架构\harness对照-rdd-vs-agene-20261025.md`。
 >
 > 迁完之后本目录预期只剩"游戏域 + 历史"。**不要再往这里加新门禁/新台账。**
 >
 > **2026-10-25 口径更新**：上面的"半退役"不代表本目录资产被排除。按
-> [多项目 Harness 施工单](<D:/Agene/docs/harness-multi-project-construction-v0.1.md>)：Agene Harness 是多项目底座，
+> [多项目 Harness 施工单](<（内部路径已省略）/docs/harness-multi-project-construction-v0.1.md>)：Agene Harness 是多项目底座，
 > 本目录的工具/门禁/技能按 **rdd.mc 项目扩展**接入统一注册与按需展开——真源保留在这里与接入统一底座并不冲突；
 > "不搬进 core"指不硬编码进通用核心，不是"永不接入"。接入完成平价验证前，本目录门禁照常运行。
 
@@ -44,7 +44,7 @@
 
 ⚠️ **消歧**（先读完再动手）：本工作区里 `harness` 有 4 个互不相干的含义。
 本目录**只**指第 1 个，其余三个是噪音：
-1. ✅ **`D:\rdd\harness\rdd-harness\`** = 本目录（AI 工程脚手架 + 用户面启动台）
+1. ✅ **`./`** = 本目录（AI 工程脚手架 + 用户面启动台）
 2. ❌ `rdd-selfcompile\scripts\opencode-harness.ps1` = headless opencode CLI 跑批器，**无人调用**
 3. ❌ `minecraft-numen\...\core\pathing\execute\ExecHarness.java` = 移动执行层
 4. ❌ `plugins\selfcompile\...\HarnessWriteLocks.java` = 写锁，**0 处引用、从未接线**
@@ -65,7 +65,7 @@
 
 ## ★ 4 条路由铁律（`registry.json` → `routing`）
 
-1. **总结 / 复盘 / 经验文档一律写 `docs`（`D:\rdd\docs\rdd-docs\rdd架构\`），
+1. **总结 / 复盘 / 经验文档一律写 `docs`（`（内部路径已省略）/docs\rdd-docs\rdd架构\`），
    绝不写进 harness 目录。** harness 只放：工具注册表 / 门禁 / 规则 / skill。
 2. 改码只走 `scripts\run-mutation.ps1`（唯一通道）。
 3. 起游戏只走 `scripts\mc-start.js gpt <分钟>`。
@@ -90,14 +90,14 @@
 
 ```powershell
 # ① 进游戏之前：查工程纪律 / 补测试 / 补规范
-node "D:\rdd\harness\rdd-harness\bin\harness-gate.js" preflight --since 2026-10-04 --keyword camera --head a91f2710
+node "./bin\harness-gate.js" preflight --since 2026-10-04 --keyword camera --head a91f2710
 
 # ② 出游戏之后：查标记 / 文档 / 总结 / 记忆图谱 / 产物 / 时间锁 / 编号 / 游戏是否关
-node "D:\rdd\harness\rdd-harness\bin\harness-gate.js" postflight --since 2026-10-04 --keyword camera --head a91f2710
+node "./bin\harness-gate.js" postflight --since 2026-10-04 --keyword camera --head a91f2710
 
 # 只看注册表 / 自检执行器自身
-node "D:\rdd\harness\rdd-harness\bin\harness-gate.js" registry
-node "D:\rdd\harness\rdd-harness\bin\harness-gate.js" selftest
+node "./bin\harness-gate.js" registry
+node "./bin\harness-gate.js" selftest
 ```
 
 退出码：`0` 全过 ／ `1` 有 BLOCK ／ `3` 环境错（不是债）。
@@ -144,7 +144,7 @@ Q6 三个机器门结果被记录 ／ **Q7 产物真的落地**（录音录像�
 
 ## 编号统一
 
-- 真源目录 `D:\rdd\docs\rdd-docs\rdd架构\自编译统一版\`
+- 真源目录 `（内部路径已省略）/docs\rdd-docs\rdd架构\自编译统一版\`
 - 现状：**最大号 69 → 下一个 70**。缺号 29/49（不必补）。
 - **新文档接最大号往后排，并同时登记 3 处**：① `README.md` §二目录表
   ② `09-更新日志.md` ③ `50-按主题导航.md`
@@ -154,8 +154,8 @@ Q6 三个机器门结果被记录 ／ **Q7 产物真的落地**（录音录像�
 
 ## 规范契约（两份，同一 id 对账）
 
-- **真源**：`D:\rdd\harness\rdd-harness\standards.md`（带 id）
-- **镜像**：`D:\rdd\docs\rdd-docs\rdd架构\自编译统一版\01-工程规范.md`（人读长文）
+- **真源**：`./standards.md`（带 id）
+- **镜像**：`（内部路径已省略）/docs\rdd-docs\rdd架构\自编译统一版\01-工程规范.md`（人读长文）
 - **改一处必须同步另一边**；postflight 的对账项按 id 比对。
 - **为什么两份**：门禁只能引用稳定 id，而写给人读的规范不该被 id 淹没。
 

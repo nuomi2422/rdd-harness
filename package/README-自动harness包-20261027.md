@@ -18,7 +18,7 @@
 
 | 项 | 为什么不在 | 新机怎么做 |
 |---|---|---|
-| **Minecraft 存档（saves/live）** | 世界不在任何 git/包里 | `node D:\rdd\tools\make-world.mjs --flat` 用原版服务端生成再拷进 saves/；难度 peaceful 要生成时写进 level.dat（74 号坑 7-2） |
+| **Minecraft 存档（saves/live）** | 世界不在任何 git/包里 | `node （内部路径已省略）/tools\make-world.mjs --flat` 用原版服务端生成再拷进 saves/；难度 peaceful 要生成时写进 level.dat（74 号坑 7-2） |
 | **mods 的 11 个 jar** | 构建产物不入包 | 按 74 号 §6 编译（先网络/代理，再 gradlew 两段） |
 | **MC 本体 + NeoForge + assets** | 0.87GB，走官方/镜像拉 | `fetch-minecraft.mjs` + NeoForge 安装器（要代理，74 号 §4） |
 | **runs/（7.8GB 历史证据）** | 太大；裁决已冻结进 cards | 不带；新机从空 runs 开始 |
@@ -29,19 +29,19 @@
 
 ```powershell
 # ① 起底座（顺序硬约束：8080 先于游戏）
-powershell -ExecutionPolicy Bypass -File D:\rdd\start-rdd.ps1
+powershell -ExecutionPolicy Bypass -File （内部路径已省略）/start-rdd.ps1
 
 # ② 冒烟自证（不碰游戏）
-node D:\rdd\harness\rdd-harness\bin\harness-gate.js selftest     # FAIL=0 才继续
-node D:\rdd\harness\rdd-harness\bin\exp-card.js selftest          # 12/12
-node D:\rdd\harness\rdd-harness\bin\exp-judge.js --selftest       # 5/5
+node ./bin\harness-gate.js selftest     # FAIL=0 才继续
+node ./bin\exp-card.js selftest          # 12/12
+node ./bin\exp-judge.js --selftest       # 5/5
 
 # ③ 自主轮回（GLM-5.3 写目标 → 运行器执行 → 机械裁判出裁决，全程无人盯）
 #    卡先冻结，判据不改；AI 不认口头结论，只认 monitor 派生数据
-node D:\rdd\harness\rdd-harness\bin\exp-cycle.js run --prefix learn --rounds 4 --minutes 25 --zero-start --goal-file experiments\journal\learn-pilot.goal.txt
+node ./bin\exp-cycle.js run --prefix learn --rounds 4 --minutes 25 --zero-start --goal-file experiments\journal\learn-pilot.goal.txt
 
 # ④ 人来看（主人只做最后一步：进游戏核看 + 说一句「我看出来了/没看出来」）
-node D:\rdd\harness\rdd-harness\bin\exp-card.js conclude experiments\cards\<卡>.json
+node ./bin\exp-card.js conclude experiments\cards\<卡>.json
 ```
 
 ## 4 · 坑速查（完整版见 74 号 §9；★=会浪费一小时的）

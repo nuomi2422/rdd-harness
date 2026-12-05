@@ -27,7 +27,7 @@ Metadata:
 ### 首选：改文件（**不需要键盘，20 tick 内生效**）
 
 ```jsonc
-// D:\rdd\mc\The Best of Twilight Forest\config\numen_api\cam.json
+// （内部路径已省略）/mc\The Best of Twilight Forest\config\numen_api\cam.json
 { "mode": "ORBIT", "target": "DDD", "possess": "DDD", ... }
 //                                  ↑ 填同伴真名 = 附身；改回 "" = 退出
 ```
@@ -73,7 +73,7 @@ Metadata:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File `
-  "D:\rdd\harness\rdd-harness\bin\send-mc-command.ps1" -Text "/cam status"
+  "./bin\send-mc-command.ps1" -Text "/cam status"
 ```
 
 历史上（换机前）返回 `FOCUS_OK …` + `SENT [/cam status] to '…'` 是送达；**现在不要信回执** ——
@@ -123,5 +123,5 @@ ffmpeg 探测顺序：先 PATH，再扫 `~/AppData/Local/Microsoft/WinGet/Packag
 
 ## 相关
 
-- 工具总索引 + 全部实测记录：`D:\rdd\harness\rdd-harness\工具总索引-20261003\70-工具总索引-编译·进游戏验证·相机·OpenClaw-20261003.md` §10
-- 规范：`D:\rdd\harness\rdd-harness\standards.md`（`S-MC` 域）
+- 工具总索引 + 全部实测记录：`./工具总索引-20261003\70-工具总索引-编译·进游戏验证·相机·OpenClaw-20261003.md` §10
+- 规范：`./standards.md`（`S-MC` 域）
