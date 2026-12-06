@@ -16,6 +16,12 @@
 
 AI 专用通道从[门面 AI-ENTRY](https://github.com/nuomi2422/restart-developmental-doer/blob/master/AI-ENTRY.md)进入，以架构 MCP 为主，源码、Harness、门面三个实现仓与 rdd-docs-public 独立知识层都可读。主人是 Harness 工程师与架构师；Harness 负责工程、验证与协作，不替代游戏领域实现。
 
+## 怎么验证游戏
+
+AI 和开发者都从 [VERIFICATION.md](VERIFICATION.md) 进入：五步取证、工具地图、时间线怎么组装、相机怎么并进证据、怎么排除竞争解释、方法论清单，以及 AI 自己登记新工具和用哪些命令自检。
+
+一句话边界：源码 → 测试 → 构建 → 安装 → 实际调用 → 世界后态；前五级都只是必要条件，工具返回成功 ≠ 游戏目标完成。实际入口和本机注册情况以 [registry.json](registry.json) 为准；目录登记不证明工具已加载或有效。
+
 ## 许可、贡献与免费边界
 
 现有发布代码的[MIT许可](LICENSE)不追溯撤回。新增原创核心的前瞻AGPL-3.0-only接收规则、逐路径审查和当前空覆盖清单见[许可范围](LICENSING.md)；**本次没有把现有核心整仓变成AGPL**。新贡献阅读[CONTRIBUTING](CONTRIBUTING.md)并按[DCO](DCO)自行知情签署。开源软件不收许可费，不承诺免费无限模型Token或算力；上游代码/API/资源各保许可。
